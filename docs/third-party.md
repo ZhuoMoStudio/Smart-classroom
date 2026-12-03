@@ -3,10 +3,10 @@
 > 本文件由 `tools/gen_third_party.py` 从 `pubspec.lock` 与 pub 缓存自动生成，
 > **请勿手工编辑** —— 手写的清单一定会与依赖实际状态脱节。
 
-- 直接依赖：16 个
+- 直接依赖：17 个
 - 开发依赖：1 个
-- 间接依赖：86 个
-- 合计：103 个
+- 间接依赖：91 个
+- 合计：109 个
 
 应用内的完整协议原文由 Flutter 框架在构建时收集，
 界面上的「开源许可」页直接调用 `showLicensePage()` 展示，
@@ -24,10 +24,11 @@
 | `flutter_secure_storage` | 10.3.4 | BSD-3-Clause |
 | `http` | 1.6.0 | BSD-3-Clause |
 | `intl` | 0.20.2 | BSD-3-Clause |
-| `package_info_plus` | 8.3.1 | BSD-3-Clause |
+| `package_info_plus` | 9.0.1 | BSD-3-Clause |
 | `path` | 1.9.1 | BSD-3-Clause |
 | `path_provider` | 2.1.6 | BSD-3-Clause |
 | `pdfrx` | 1.3.5 | MIT |
+| `permission_handler` | 11.4.0 | MIT |
 | `shared_preferences` | 2.5.6 | BSD-3-Clause |
 | `url_launcher` | 6.3.3 | BSD-3-Clause |
 | `uuid` | 4.6.0 | MIT |
@@ -43,7 +44,7 @@
 
 | 组件 | 版本 | 协议 |
 |---|---|---|
-| `archive` | 3.6.1 | BSD-3-Clause |
+| `archive` | 3.6.1 | MIT |
 | `args` | 2.7.0 | BSD-3-Clause |
 | `async` | 2.13.1 | BSD-3-Clause |
 | `audioplayers_android` | 5.3.0 | MIT |
@@ -93,6 +94,11 @@
 | `path_provider_linux` | 2.2.2 | BSD-3-Clause |
 | `path_provider_platform_interface` | 2.1.3 | BSD-3-Clause |
 | `path_provider_windows` | 2.3.0 | BSD-3-Clause |
+| `permission_handler_android` | 12.1.0 | MIT |
+| `permission_handler_apple` | 9.6.5 | MIT |
+| `permission_handler_html` | 0.1.4+1 | MIT |
+| `permission_handler_platform_interface` | 4.4.1 | MIT |
+| `permission_handler_windows` | 0.2.4 | MIT |
 | `petitparser` | 7.0.2 | MIT |
 | `platform` | 3.2.0 | BSD-3-Clause |
 | `plugin_platform_interface` | 2.1.8 | BSD-3-Clause |
