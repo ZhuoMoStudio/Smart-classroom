@@ -18,9 +18,9 @@ dependencies:
   path_provider: ^2.1.2
   flutter_secure_storage: ^10.3.4
   file_picker: 10.3.8
-  http: ^1.2.0
+  http: ^1.7.0
   audioplayers: ^6.0.0
-  uuid: ^4.3.3
+  uuid: ^4.7.0
   package_info_plus: ^9.0.1
   url_launcher: ^6.3.3
   excel: ^3.0.0
